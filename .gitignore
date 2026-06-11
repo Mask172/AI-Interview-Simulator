@@ -1,0 +1,19 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Environment
+.env
+
+# Logs
+interview_logs.json
+
+# VS Code
+.vscode/
+
+# Audio
+*.webm
